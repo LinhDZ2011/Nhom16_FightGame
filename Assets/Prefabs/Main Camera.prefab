@@ -154,5 +154,11 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+  opponentTargets: []
   smoothSpeed: 0.125
-  offset: {x: 6, y: 0, z: 3}
+  defaultCameraHeight: 2.23
+  baseDistanceX: 9.2
+  minDistanceX: 8.5
+  maxDistanceX: 12.5
+  distanceMultiplier: 0.25
+  cameraPitch: 0
